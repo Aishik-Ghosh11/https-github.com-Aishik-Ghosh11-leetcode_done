@@ -1,21 +1,19 @@
 class ProductOfNumbers {
-private:
-    std::vector<int> prefix{1};
+    vector<int> numbers;
 public:
     ProductOfNumbers() {
-        prefix.reserve(4*1e4);
-        prefix.push_back(1);
+        
     }
     void add(int num) {
-        if(num > 0) {
-            prefix.push_back(prefix.back() * num);
-        } else {
-            prefix = {1};
-        }
+        numbers.push_back(num);
     }
     int getProduct(int k) {
-        if(k >= prefix.size()) return 0;
-        return prefix.back() / prefix[prefix.size()-k-1];
+        int size = numbers.size();
+        int product = 1;
+        for (int i=size-k; i < size; i++) {
+            product *= numbers[i];
+        }
+        return product;
     }
 };
 
