@@ -13,7 +13,6 @@ class Solution:
             sn += x
             sc += w
 
-            # Advance head while the next line is better or equal at sn.
             nxt_idx = head + 1
             n_lines = len(ms)
             cur_val = ms[head] * sn + bs[head]
@@ -30,7 +29,6 @@ class Solution:
             m = -sc
             b = ans - k * sc
 
-            # Maintain lower hull; keep at least 2 lines before popping.
             while len(ms) - head > 1:
                 m1, b1 = ms[-1], bs[-1]
                 if (b1 - bs[-2]) * (m1 - m) >= (b - b1) * (ms[-2] - m1):
