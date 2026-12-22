@@ -788,6 +788,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1174-immediate-food-delivery-ii](https://github.com/Aishik-Ghosh11/https-github.com-Aishik-Ghosh11-leetcode_done/tree/master/1174-immediate-food-delivery-ii) |
 | [1179-reformat-department-table](https://github.com/Aishik-Ghosh11/https-github.com-Aishik-Ghosh11-leetcode_done/tree/master/1179-reformat-department-table) |
 | [1193-monthly-transactions-i](https://github.com/Aishik-Ghosh11/https-github.com-Aishik-Ghosh11-leetcode_done/tree/master/1193-monthly-transactions-i) |
+| [1667-fix-names-in-a-table](https://github.com/Aishik-Ghosh11/https-github.com-Aishik-Ghosh11-leetcode_done/tree/master/1667-fix-names-in-a-table) |
 ## String Matching
 |  |
 | ------- |
