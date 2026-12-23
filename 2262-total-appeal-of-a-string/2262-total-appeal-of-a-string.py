@@ -1,22 +1,19 @@
+import numpy as np
+
+
 class Solution:
     def appealSum(self, s: str) -> int:
         n = len(s)
-        total = n * (n + 1) // 2
-        last = [-1] * 26
-        bad = [0] * 26
-
-        for i, ch in enumerate(s):
-            c = ord(ch) - 97
-            gap = i - last[c] - 1
-            bad[c] += gap * (gap + 1) // 2
-            last[c] = i
-
-        ans = 0
-        for c in range(26):
-            gap = n - last[c] - 1
-            bad[c] += gap * (gap + 1) // 2
-            ans += total - bad[c]
+        idx_dict = {}
+        for i , c in enumerate(s):
+            if c not in idx_dict:
+                idx_dict[c] = [i]
+            else:
+                idx_dict[c].append(i)
         
-        return ans
-
-
+        csum = 0
+        for c in idx_dict:
+            arr = np.diff([-1] + idx_dict[c] + [len(s)])
+            csum += np.sum(arr * (arr - 1))
+        print(idx_dict)
+        return int((len(s) * (len(s) + 1) * len(idx_dict) - int(csum))//2)
